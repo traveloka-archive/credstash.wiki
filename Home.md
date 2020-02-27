@@ -1,1 +1,1 @@
-Welcome to the credstash wiki! **BY: MOHAMMED ISRAIL**
+Welcome to the credstash wiki!
